@@ -46,8 +46,7 @@ export default function Header() {
       <header className={`${styles.header} ${scrolled ? styles.scrolled : ""} ${overHero ? styles.overHero : ""}`}>
         <div className={styles.inner}>
           <Link to="/" className={styles.logo} onClick={closeMenu}>
-            <span className={styles.logoName}>ATELIER.</span>
-            <span className={styles.logoSub}>ARCHITECTURE & DESIGN</span>
+            <img src={`${import.meta.env.BASE_URL}images/ada-architecture.png`} width={432} height={412} alt="ADA Architecture — Accueil" />
           </Link>
           <nav className={styles.desktopNav} aria-label="Navigation principale">
             {links.map(link => (
@@ -58,7 +57,7 @@ export default function Header() {
             ))}
           </nav>
           <Link to="/contact" className={styles.contactButton}>
-            Parlons de votre projet <ArrowUpRight size={16} />
+            Contact <ArrowUpRight size={16} />
           </Link>
           <button className={styles.menuButton} onClick={() => setMenuOpen(v => !v)}
             aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"} aria-expanded={menuOpen}>
@@ -78,7 +77,7 @@ export default function Header() {
           ))}
           <Link to="/contact" onClick={closeMenu} tabIndex={menuOpen ? 0 : -1}
             className={`mobileLink ${styles.mobileContact}`}>
-            Parlons de votre projet <ArrowUpRight />
+            Contact <ArrowUpRight />
           </Link>
         </nav>
         <span className={styles.menuCaption}>CRÉER DES ESPACES QUI ONT DU SENS.</span>

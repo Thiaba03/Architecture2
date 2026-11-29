@@ -2,7 +2,6 @@
 .inner { display: grid; gap: clamp(42px, 7vw, 96px); width: min(100%, 1260px); margin: 0 auto; }
 .layout, .reviews, .faq { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: clamp(28px, 6vw, 90px); }
 .heading { display: flex; flex-direction: column; justify-content: space-between; gap: 34px; padding-block: 10px 4px; }
-.tag { display: inline-flex; align-items: center; gap: 7px; padding: 7px 11px; border-radius: 100px; background: #f2f2f2; font-size: .875rem; font-weight: 700; }
 .heading h1 { max-width: 12ch; margin: 17px 0 18px; font-size: clamp(3rem, 6vw, 6.5rem); }
 .heading p, .faq > div > p, .reviewIntro > p { max-width: 42ch; color: #444; line-height: 1.6; }
 .details { display: flex; align-items: center; gap: 13px; }

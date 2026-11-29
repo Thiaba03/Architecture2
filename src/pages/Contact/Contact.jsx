@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, MessageCircle } from "lucide-react";
+import { Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 import styles from "./Contact.module.css";
 
@@ -99,7 +99,7 @@ function ReviewSection() {
     <section className={styles.reviews} aria-labelledby="avis-title">
       <div className={styles.reviewIntro}>
         <h2 id="avis-title">Avis clients</h2>
-        <p>Vous avez travaillé avec ATELIER ? Partagez votre expérience du projet.</p>
+        <p>Vous avez travaillé avec ADA Architecture ? Partagez votre expérience du projet.</p>
         <div className={styles.reviewCard} aria-live="polite">
           {review ? (
             <>
@@ -135,8 +135,7 @@ export default function Contact() {
         <section className={styles.layout} aria-labelledby="contact-title">
           <header className={styles.heading}>
             <div>
-              <span className={styles.tag}><MessageCircle size={16} aria-hidden="true" /> Contact</span>
-              <h1 id="contact-title" className="page-title">Parlons de votre projet.</h1>
+              <h1 id="contact-title" className="page-title">Contact</h1>
               <p>Racontez-nous ce que vous imaginez et où en est votre projet.</p>
             </div>
             <div className={styles.details}>

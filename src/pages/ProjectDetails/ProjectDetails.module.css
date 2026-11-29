@@ -24,3 +24,6 @@
 .overview { overflow: hidden; border-radius: 22px; }
 .cover, .meta, .photos img { background: #eaeae8; }
 .photos img { border-radius: 16px; }
+
+.coverOriginal { width: 100%; height: auto; align-self: center; }
+.photos.originalPhotos img { aspect-ratio: auto; }

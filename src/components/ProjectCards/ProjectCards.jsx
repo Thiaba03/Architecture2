@@ -46,7 +46,7 @@ export default function ProjectCards({ projects, heading: Heading = "h3" }) {
               <img src={project.cover} alt="" />
               <div className={styles.caption}>
                 <p className={styles.meta}>
-                  {project.illustrative ? "Concept" : project.category} <span aria-hidden="true">·</span> {project.location}
+                  {[project.illustrative ? "Concept" : project.category, project.location].filter(Boolean).join(" · ")}
                 </p>
                 <Heading>{project.title}</Heading>
                 <p>{project.description}</p>

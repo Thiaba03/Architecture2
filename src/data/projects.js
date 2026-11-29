@@ -1,4 +1,39 @@
+const imageBase = `${import.meta.env.BASE_URL}images/`;
+
 const projects = [
+  {
+    id: 7,
+    slug: "femafoot",
+    title: "FEMAFOOT",
+    category: "Institutionnel",
+    description: "Un ensemble aux façades minérales, organisé autour d’une entrée courbe, de bassins et de jardins.",
+    cover: imageBase + "femafoot-entree.webp",
+    images: [
+      imageBase + "femafoot-facade.webp",
+      imageBase + "femafoot-aile.webp",
+      imageBase + "femafoot-jardin.webp",
+    ],
+    preserveImageRatio: true,
+    featured: false,
+    model: null,
+  },
+  {
+    id: 8,
+    slug: "villa-contemporaine",
+    title: "Villa contemporaine",
+    category: "Résidentiel",
+    description: "Une villa aux lignes sobres, avec un séjour en double hauteur et des intérieurs qui associent bois, pierre claire et lumière naturelle.",
+    cover: imageBase + "villa-contemporaine-facade.webp",
+    images: [
+      imageBase + "villa-contemporaine-sejour.webp",
+      imageBase + "villa-contemporaine-salon.webp",
+      imageBase + "villa-contemporaine-cuisine.webp",
+      imageBase + "villa-contemporaine-salle-a-manger.webp",
+    ],
+    preserveImageRatio: true,
+    featured: false,
+    model: null,
+  },
   {
     id: 1, slug: "maison-minerale", title: "Maison Minérale",
     category: "Résidentiel", location: "Provence, France", year: "2025",
@@ -34,7 +69,7 @@ const projects = [
       "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1600",
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600"
     ],
-    featured: false, model: null
+    featured: true, model: null
   },
   {
     id: 4, slug: "maison-des-pins", title: "Maison des Pins",

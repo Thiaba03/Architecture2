@@ -5,7 +5,7 @@ import projects from "../../data/projects";
 import styles from "./Projects.module.css";
 
 const categories = ["Tous", ...new Set(projects.map(project => project.category))];
-const feature = projects.find(project => project.slug === "villa-horizon");
+const feature = projects.find(project => project.slug === "villa-contemporaine");
 
 export default function Projects() {
   const galleryRef = useRef(null);
@@ -31,7 +31,7 @@ export default function Projects() {
           <Link to={`/projet/${feature.slug}`} className={styles.feature} aria-label={`Voir la fiche de ${feature.title}`}>
             <img src={feature.cover} alt="" fetchpriority="high" />
             <div className={styles.featureText}>
-              <span>{feature.location}</span>
+              <span>{feature.location || feature.category}</span>
               <strong>{feature.title}</strong>
             </div>
           </Link>

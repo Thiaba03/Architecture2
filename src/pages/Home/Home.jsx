@@ -11,7 +11,7 @@ const studioCard = {
   href: "/studio",
   cover: imageBase + "atelier-maquette.webp",
 };
-const projectCards = projects.filter(project => !project.illustrative).map(project => ({
+const projectCards = projects.filter(project => project.featured).map(project => ({
   ...project,
   href: `/projet/${project.slug}`,
 }));
@@ -104,7 +104,7 @@ export default function Home() {
           <div className={styles.contactContent}>
             <h2 id="contact-title">Votre projet commence par une conversation.</h2>
             <p>Racontez-nous le lieu et ce que vous aimeriez en faire.</p>
-            <Link to="/contact" className={styles.heroButton}>Parlons de votre projet</Link>
+            <Link to="/contact" className={styles.heroButton}>Contact</Link>
           </div>
         </section>
       </div>
