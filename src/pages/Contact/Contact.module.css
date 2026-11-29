@@ -13,7 +13,7 @@
 .formPanel :is(h2, h3) { margin-bottom: 23px; font: 750 clamp(1.5rem, 2.5vw, 2rem)/1.1 var(--font-heading); letter-spacing: -.05em; }
 .formPanel p { line-height: 1.55; }
 .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 13px; }
-.fields label { display: grid; align-content: start; gap: 7px; font-size: .875rem; font-weight: 650; }
+.fields label { display: grid; align-content: start; gap: 7px; font-size: .875rem; font-weight: 500; }
 .fields input, .fields select, .fields textarea {
   width: 100%;
   min-height: 46px;
@@ -21,9 +21,17 @@
   border: 1px solid #d6d6d6;
   border-radius: 10px;
   background: #fafafa;
-  color: #111;
+  color: #242424;
   font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.45;
 }
+.fields input::placeholder, .fields textarea::placeholder {
+  color: #686868;
+  opacity: 1;
+}
+.fields select:invalid { color: #686868; }
+.fields select option { color: #242424; }
 .fields textarea { resize: vertical; }
 .fields .full { grid-column: 1 / -1; }
 .primaryButton, .secondaryButton { min-height: 46px; padding: 9px 19px; border: 1px solid #171717; border-radius: 100px; font-weight: 700; }
