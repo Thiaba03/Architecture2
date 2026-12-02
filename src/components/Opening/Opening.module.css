@@ -1,0 +1,61 @@
+.screen {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: radial-gradient(ellipse at center, #131a22, #030405 66%);
+  color: white;
+}
+.screen[open] {
+  display: grid;
+  place-items: center;
+  animation: fadeOut .48s ease 2.22s both;
+}
+.screen::backdrop { background: transparent; }
+:global(body):has(.screen[open]) { overflow: hidden; }
+
+.logo {
+  position: relative;
+  width: clamp(150px, 30vw, 290px);
+  height: auto;
+  filter: brightness(0) invert(1);
+  animation: reveal 1.7s ease-out both;
+}
+.light {
+  position: absolute;
+  inset: -35%;
+  background: linear-gradient(107deg, transparent 47%, #c7e4fd38 50%, transparent 53%);
+  pointer-events: none;
+  animation: sweep 1.8s ease-out both;
+}
+.skip {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  min-height: 44px;
+  padding: 8px 17px;
+  border: 1px solid #73818c;
+  border-radius: 100px;
+  background: #10161c;
+  color: white;
+  font-size: .875rem;
+}
+@keyframes reveal {
+  from { opacity: 0; transform: scale(.85); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes sweep {
+  0% { opacity: 0; transform: translateX(-36%); }
+  40% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(36%); }
+}
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}

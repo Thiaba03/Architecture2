@@ -1,3 +1,4 @@
+import Opening from "./components/Opening/Opening";
 import React from 'react';
 import { Route, Routes, useLocation } from "react-router-dom";
 import { useEffect } from "react";
@@ -39,6 +40,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <Opening />
     </>
   );
 }
