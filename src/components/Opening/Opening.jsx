@@ -43,9 +43,6 @@ export default function Opening() {
         src={`${import.meta.env.BASE_URL}images/ada-architecture.png`}
         alt="ADA Architecture"
       />
-      <button className={styles.skip} type="button" onClick={() => setPlaying(false)}>
-        Passer l’intro
-      </button>
     </dialog>
   );
 }
